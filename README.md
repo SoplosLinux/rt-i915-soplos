@@ -55,6 +55,8 @@ before.
 | File | Kernel versions | Base |
 |------|-----------------|------|
 | `patches/0001-rt-i915-7.2.patch` | Linux 7.2.x | written against 7.2.6 |
+| `patches/0001-rt-i915-7.3.patch` | Linux 7.3.x | port of the 7.2 patch |
+| `patches/0001-rt-i915-7.4.patch` | Linux 7.4 | port of the 7.3 patch, without the execlists change |
 | `patches/0001-rt-i915-6.18.patch` | Linux 6.18 LTS (6.18.62) | port of the 7.2 patch |
 
 One file per `major.minor` line, as with the other Soplos patch repos.

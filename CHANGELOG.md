@@ -1,5 +1,11 @@
 # Changelog — rt-i915-soplos
 
+## 1.3.0 — 2026-12-21
+
+### Added
+
+- `0001-rt-i915-7.4.patch` — port of the 7.3 patch to Linux 7.4. Linux 7.4 no longer disables interrupts around `execlists_dequeue()` (the `execlists_dequeue_irq()` wrapper is gone), so the `intel_execlists_submission.c` change is dropped and the patch touches 6 files instead of 7. The vblank, cursor, tracepoint and Kconfig changes apply with fuzz 1-2 and offsets up to 131 lines, and were checked to land in the same functions. This file is written with the new offsets and applies to `v7.4` without fuzz. The remaining `local_irq_disable()` calls of `intel_gt_pm.c` only protect a seqcount. Not compiled or boot-tested.
+
 ## 1.2.0 — 2026-11-08
 
 ### Added
